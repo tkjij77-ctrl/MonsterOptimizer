@@ -1,0 +1,46 @@
+tps:
+  stages:
+    18:
+      view-distance: 6
+      mob-spawning: true
+      clear-drops: false
+      unload-chunks: false
+      disable-ai-range: 32
+    15:
+      view-distance: 4
+      mob-spawning: false
+      clear-drops: true
+      unload-chunks: true
+      disable-ai-range: 24
+    12:
+      view-distance: 3
+      mob-spawning: false
+      clear-drops: true
+      unload-chunks: true
+      disable-ai-range: 16
+    10:
+      view-distance: 2
+      mob-spawning: false
+      clear-drops: true
+      unload-chunks: true
+      disable-ai-range: 0
+  emergency-view-distance: 2
+
+view-distance:
+  thresholds:
+    "20": 8
+    "50": 6
+    "default": 4
+  simulation-multiplier: 0.75
+
+entity:
+  max-drops-per-world: 100
+  clear-batch-size: 10
+
+chunks:
+  unload-enabled: true
+  unload-distance: 64
+
+stats:
+  log-interval-seconds: 30
+  log-format: JSON

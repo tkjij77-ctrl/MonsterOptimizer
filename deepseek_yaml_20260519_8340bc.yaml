@@ -1,0 +1,15 @@
+name: MonsterOptimizer
+version: 2.5.0
+main: me.you.monsteroptimizer.MonsterOptimizer
+api-version: "1.16"
+description: Universal server optimizer (1.16 - 1.26)
+author: YourName
+commands:
+  monster:
+    description: Control MonsterOptimizer
+    usage: /monster <reload|status|emergency>
+    permission: monster.admin
+permissions:
+  monster.admin:
+    description: Full control
+    default: op
